@@ -1,0 +1,30 @@
+{
+  "name": "AI 수익화 리포트",
+  "short_name": "AI 수익화",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F8F7F4",
+  "theme_color": "#F8F7F4",
+  "lang": "ko",
+  "description": "해외 AI 수익화 사례를 매일 아침 한 페이지로 정리한 리포트",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
