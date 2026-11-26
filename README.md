@@ -14,18 +14,14 @@
 | `manifest.json` | 홈 화면 아이콘·이름 설정 |
 | `icon.svg`, `icon-192.png`, `icon-512.png`, `apple-touch-icon.png` | 아이콘 |
 | `.nojekyll` | GitHub Pages가 Jekyll 없이 파일을 그대로 올리도록 함 |
+| `sync_report.py` | 매일 갱신용: `downloads/해외_AI_수익화_리포트.html`의 데이터만 이 페이지로 옮겨 줌 |
 
 ## 새 회차 추가 방법 (매일 07:30 자동 작업용)
 
-1. `downloads/해외_AI_수익화_리포트.html`에 REPORT_DATA 맨 앞에 새 회차를 추가합니다.
-2. 이 폴더의 `index.html`도 같은 내용으로 갱신합니다.
+1. `downloads/해외_AI_수익화_리포트.html`의 REPORT_DATA 맨 앞에 새 회차를 추가합니다.
+2. 아래 둘을 실행합니다. `sync_report.py`가 `<head>`(타이틀·홈 화면 메타태그·파비콘·manifest)는 그대로 두고 데이터와 `1~NN회차` 표기만 맞춰 줍니다.
    ```bash
-   cp /workspace/downloads/해외_AI_수익화_리포트.html /tmp/new.html   # 또는 편집한 파일
+   python3 /workspace/ai-revenue-reports/sync_report.py
+   cd /workspace/ai-revenue-reports && git add -A && git commit -m "12회차 추가" && git push origin main
    ```
-   `index.html`의 `<head>`에는 홈 화면용 메타태그·파비콘·manifest 링크가 들어 있으므로,
-   원본 파일을 통째로 덮어쓰지 말고 **`<script id="report-data" type="application/json">` 안의 데이터 부분만** 교체합니다.
-3. 커밋하고 푸시하면 1~2분 안에 사이트에 반영됩니다.
-   ```bash
-   cd /workspace/ai-revenue-reports
-   git add index.html && git commit -m "12회차 추가" && git push origin main
-   ```
+3. 1~2분 뒤 https://weongeun-na.github.io/ai-revenue-reports/ 가 새 회차로 열리는지 확인합니다.
