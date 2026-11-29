@@ -318,7 +318,7 @@ def build_malgeunsam():
     <div class="hero">
       <h1>기종과 대수만 고르면<br>예상 금액이 바로 나옵니다</h1>
       <p>광주 북구·매곡동에서 에어컨·냉장고 분해세척을 하는 {PAGE_BIZ['malgeunsam']}입니다. 대수 할인까지 자동으로 계산해 드립니다.</p>
-      <div class="pills"><span>분해 고압세척</span><span>2대 이상 대수 할인</span><span>광주 북구·전지역 방문</span></div>
+      <div class="pills"><span>분해 고압세척</span><span>2대 이상 대수 할인</span><span>냉장고 분해세척</span></div>
     </div>
 
     <section>
@@ -426,7 +426,7 @@ def build_sujeong():
     <div class="hero">
       <h1>기종과 대수만 고르면<br>예상 금액이 바로 나옵니다</h1>
       <p>서울 중랑구 망우동에서 부부가 직접 방문해 에어컨을 분해세척하는 {PAGE_BIZ['sujeong']}입니다. 기종별 단가가 정해져 있어 미리 금액을 확인하실 수 있습니다.</p>
-      <div class="pills"><span>부부 2인 직접 방문</span><span>기종별 정찰 단가</span><span>서울 중랑·동부권</span></div>
+      <div class="pills"><span>부부 2인 직접 방문</span><span>기종별 공개 단가</span><span>카카오톡 상담</span></div>
     </div>
 
     <section>
