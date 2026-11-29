@@ -614,7 +614,7 @@ WOORIM = {
 }
 def build_woorim():
     rows = "".join(
-        f"""<tr{' class="on"' if k in (14,20,24,30,34,40,50,65) else ''}><td>{k}평</td><td class="num">{w[0]}만</td><td class="num">{w[1]}만</td><td class="num">{w[2]}만</td><td class="num">{w[3]}만</td></tr>"""
+        f"""<tr><td>{k}평</td><td class="num">{w[0]}만</td><td class="num">{w[1]}만</td><td class="num">{w[2]}만</td><td class="num">{w[3]}만</td></tr>"""
         for k, w in WOORIM.items() if k in (14,18,20,24,28,30,34,40,50,65))
     body = f"""
     <div class="hero">
