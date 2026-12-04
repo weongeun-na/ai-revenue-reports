@@ -227,7 +227,7 @@ body = f"""
         </div>
       </div>
 
-      <div class="madeby">만든 곳 · 마케팅 자동화 시스템 <b>{BRAND}</b><br>이 화면은 {BIZ} 사장님께 보여드리기 위해 공개 단가로 만든 시안입니다.</div>
+      <div class="madeby">만든 곳 · 마케팅 자동화 시스템<br><b style="font-size:12px">{BRAND}</b><br>이 화면은 {BIZ} 사장님께 보여드리기 위해 공개 단가로 만든 시안입니다.</div>
     </section>
     """
 
@@ -304,7 +304,7 @@ html = html.replace(
 # 사장님 대신 '사장님 안내'라는 이름으로 서비스명 노출
 html = html.replace(
     '<div class="dd">※ 본 화면은 시범 데모입니다.',
-    f'<div class="madeby2" style="margin-bottom:8px;color:#2B3B4D"><b>{BRAND}</b> · 만든 곳 마케팅 자동화 시스템</div>\n    <div class="dd">※ 본 화면은 시범 데모입니다.'
+    f'<div class="madeby2" style="margin:10px 0 8px;color:#2B3B4D"><b>{BRAND}</b> · 마케팅 자동화 시스템</div>\n    <div class="dd">※ 본 화면은 시범 데모입니다.'
 )
 
 out = HERE / "sujeong-desk" / "index.html"
