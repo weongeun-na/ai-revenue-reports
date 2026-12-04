@@ -720,6 +720,8 @@ def build_index():
          "사무실 평당 1만 원부터 · 외창 10만 원부터<br>곰팡이·스티커 제거는 추가 옵션"),
         ("04", "우림도배", "도배·장판 · 경기 고양시 일산동구", "woorim/",
          "평수별 합지·실크·장판·데코 시공비<br>14평 77만 ~ 65평 230만 (합지)"),
+        ("05", "수정클린 (진단지 판)", "에어컨 청소 · 서울 중랑구 망우동", "sujeong-desk/",
+         "문의 새는 곳 진단지 + 값 안내(9,900원~79만 원)<br>예상 견적 범위 · 새는 문의 3가지"),
     ]
     cards = "".join(f"""
     <a class="item" href="{slug}">
@@ -736,8 +738,8 @@ def build_index():
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0C1E31">
 <meta name="robots" content="noindex,nofollow">
-<title>견적 실장 맞춤 데모 4곳 | 2026-11-29</title>
-<meta name="description" content="업체별 공개 단가를 반영한 견적 화면 시범 데모 4곳. 실제 금액은 현장 확인 후 확정됩니다.">
+<title>문의 새는 곳 막는 견적 데스크 · 업체별 맞춤 데모 | 2026-12-05</title>
+<meta name="description" content="업체별 공개 단가를 반영한 견적 화면 시범 데모. 문의 새는 곳 진단지와 값 안내(9,900원~79만 원)가 붙은 판이 있습니다.">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>{INDEX_CSS}</style>
@@ -745,8 +747,8 @@ def build_index():
 <body>
 <div class="shell">
   <div class="head">
-    <div class="k">맞춤 데모 · 2026-11-29</div>
-    <h1>업체별 견적 화면<br>시범 데모 4곳</h1>
+    <div class="k">문의 새는 곳 막는 견적 데스크 · 2026-12-05</div>
+    <h1>업체별 견적 화면<br>시범 데모 5곳</h1>
     <p>각 업체가 공개한 단가를 그대로 반영해 만든 체험용 화면입니다.<br>업체를 누르면 손님이 보게 될 화면이 열립니다.</p>
   </div>
   <div class="demo">※ 본 화면은 시범 데모입니다. 실제 금액은 현장 확인 후 확정되며, 입력한 손님 정보는 실제 업체로 전송되지 않습니다.</div>
@@ -756,8 +758,9 @@ def build_index():
     · 업체가 공개한 실제 단가표와 대수·평수 할인 규칙<br>
     · 예상 금액 자동 계산(선택할 때마다 바로 반영)<br>
     · 개인정보 수집·이용 동의(목적·항목·보관 기간 안내)<br>
-    · 상·하단 시범 데모 표기, 실제 전송 없는 체험 모드<br><br>
-    상호별 공개 정보는 각 업체의 블로그·당근 프로필에서 확인한 값입니다. 문의: 원근 님(마케팅 자동화 시스템)
+    · 상·하단 시범 데모 표기, 실제 전송 없는 체험 모드<br>
+    · 05번에는 <b>문의 새는 곳 진단지</b>(업종 기준 예상 견적 범위 + 새는 문의 3가지)와 <b>값 안내</b>(9,900원 진단 → 199,000원 → 390,000원 → 790,000원 · 월 구독료 없음)<br><br>
+    상호별 공개 정보는 각 업체의 블로그·당근 프로필에서 확인한 값입니다. 문의: 원근 님(마케팅 자동화 시스템 · 문의 새는 곳 막는 견적 데스크)
   </div>
 </div>
 </body>
